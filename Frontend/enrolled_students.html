@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Application</title>
+   <style>
+            td{
+                background-color: aliceblue;
+            }
+    
+            body{
+                padding: 50px;
+            }
+        </style>
+    <script type="text/javascript" src="script.js"></script>
+</head>
+
+<body>
+    <h1 style="padding-left: 590px; padding-bottom: 60px;">Enrolled Students</h1>
+
+    <table align="center" border="2" style="background-color: black;">
+        <tr align="center" style="background-color: rgb(85, 211, 242);">
+            <th style="width: 40px; height: 40px;">ID</th>
+            <th style="width: 200px;">Name</th>
+            <th style="width: 200px;">Course Name</th>
+            <th style="width: 300px;">EmailId</th>
+        </tr>
+        <tbody align="center" id="enroll"></tbody>
+    </table>
+
+    <script type="text/javascript">
+        window.onload = function(){
+            showenrollstudents();
+        }
+    </script>
+</body>
+</html>

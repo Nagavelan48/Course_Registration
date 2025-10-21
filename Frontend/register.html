@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Application</title>
+  <style>
+            body {
+                background-color: rgb(131, 199, 222);
+                text-align: center; 
+            }
+
+            form {
+                margin:  auto;
+                padding: 70px;
+                width: 400px; 
+                background-color: #fff;
+            }
+
+            input, select, button {
+                width: 60%;
+                padding: 10px;
+                margin: 10px;
+            }
+
+            button {
+                background-color: #1e00ff;
+                color: white; 
+                font-weight: bold;
+                font-size: medium;
+                cursor: pointer; 
+            }
+
+            button:hover {
+                background-color: #27448e; 
+            }
+        
+        </style>
+</head>
+<body>
+    <h1>Register a Course</h1>
+    <form action="http://localhost:8080/courses/save" method="post">
+    <label for="name">Enter your name:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label for="email">Enter your emailId:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label for="course">Choose a Course</label><br>
+    <select id="course" name="coursename">
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="C++">C++</option>
+    </select>
+    <br><br>
+    <button type="submit" onclick="show()">Submit</button>
+    </form>
+
+    <script>
+        function show(){
+            alert("Successfully registered a course");
+        }
+    </script>
+</body>
+</html>

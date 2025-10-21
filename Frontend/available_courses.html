@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Application</title>
+  <style>
+            td{
+                background-color: aliceblue;
+            }
+    
+            body{
+                padding: 50px;
+            }
+        </style>
+    <script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+    <table border="2" align="center" style="background-color: black;">
+        <tr align="center" style="background-color: rgb(145, 170, 170);">
+            <th style="height: 40px; width: 80px;">Course Id</th>
+            <th style="width: 180px;">Course Name</th>
+            <th style="width: 170px;">Trainer</th>
+            <th style="width: 170px;">Duration(in Weeks)</th>
+        </tr>
+        <tbody align="center" id="coursetable"></tbody>
+    </table>
+    
+
+    <script type="text/javascript">
+        window.onload = function(){
+            showcourses();
+        }
+    </script>
+</body>
+</html>
